@@ -1562,7 +1562,7 @@
           "frame_start": 1160,
           "merge": false,
           "offscreen": false,
-          "speaker": "jak"
+          "speaker": "daxter"
         },
         {
           "frame_end": 1420,
@@ -1576,7 +1576,7 @@
           "frame_start": 1425,
           "merge": false,
           "offscreen": false,
-          "speaker": "daxter"
+          "speaker": "keira"
         },
         {
           "frame_end": 1635,
@@ -1597,7 +1597,7 @@
           "frame_start": 1695,
           "merge": false,
           "offscreen": false,
-          "speaker": "keira"
+          "speaker": "jak"
         },
         {
           "frame_end": 1803,

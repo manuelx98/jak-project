@@ -32,7 +32,7 @@
       "No, a dire il vero no.",
       "Questi Cacciatori mi procurano degli oggetti che mi servono, fuori dalle mura della città.",
       "Ogni artefatto o arma che valga la pena possedere passa per le MIE mani",
-      "e se tu lavorassi per me potrei darti alcuni dei pezzi migliori, mmh...",
+      "e se tu lavorassi per me potrei darti alcuni dei pezzi migliori, mmh?",
       "Cacciare Teste di Metallo per avere giocattoli? Per me va benissimo!",
       "Frena Jak, e anche tu cicciobello! Avete fatto i conti senza di me, cocchi...",
       "perché NON ESISTE PROPRIO che io vada ancora là fuori, in mezzo a quelle Teste di Metallo.",
@@ -80,7 +80,7 @@
       "Dite a Torn che il Barone Praxis prepara qualcosa di grosso.",
       "Penso che abbia a che fare con quel simbolo.",
       "Di che simbolo parli?",
-      "Il Sigillo della Casa di Mar, il fondatore di Haven City.",
+      "È il Sigillo della Casa di Mar, il fondatore di Haven City.",
       "Ci hanno mandati in una missione suicida pur di trovare opere d'arte risalenti al tempo del suo regno.",
       "Se volete indagare, interrogate la vecchia indovina cieca.",
       "Si chiama Onin, la troverete al Bazar. Lei potrebbe dirvi qualcosa di più.",
@@ -96,7 +96,7 @@
     ],
     "atoll-sniper-e": [
       "BOOM! Cinque punti per noi, Teste di Metallo: zero!",
-      "Ragazzi era l'ultimo. Dite a Krew che li abbiamo cucinati per bene.",
+      "Ragazzi, era l'ultimo. Dite a Krew che li abbiamo cucinati per bene.",
       "Io pulisco il Peace Maker e raccolgo trofei. Niente male, non è vero?"
     ],
     "castle-krew-boss-fight-intro": [
@@ -105,12 +105,12 @@
       "Grazie. Quasi quasi mi commuovo.",
       "Sai, io amo le armi: amo la loro forma, il loro peso, e anche il loro odore...",
       "Io dico che devi farti curare.",
-      "La mia preferita era l'arma che aveva costruito Mar per violare il nido delle Teste di Metallo.",
+      "La mia preferita era l'arma che aveva costruito Mar per violare il Nido delle Teste di Metallo.",
       "Ma quello stolto morì prima di usarla. Ah, che peccato!",
       "Così la mia preferita è la Bomba Perforante, che ho completato ora.",
       "Il mio gioiello è così potente da spaccare la Pietra del Precursor",
       "e liberare l'enorme energia che contiene.",
-      "Quando il Barone avrà la Pietra la porteremo nascosta nell'ultimo carico di Eco al nido delle Teste di Metallo.",
+      "Quando il Barone avrà la Pietra la porteremo nascosta nell'ultimo carico di Eco al Nido delle Teste di Metallo.",
       "Un bel dolce a sorpresa! Mhmhmhmh",
       "Prendi questo potenziamento per arma e dimentica ciò che hai visto.",
       "Non questa volta, Krew. Sono stanco di fare il tuo sicario!",
@@ -288,7 +288,7 @@
     ],
     "city-defend-stadium-intro": [
       "Il Rift Rider è finito.",
-      "Ma se mio padre ha ragione, e l'Anello è nel nido delle Teste di Metallo,",
+      "Ma se mio padre ha ragione, e l'Anello è nel Nido delle Teste di Metallo,",
       "come facciamo a portare quest'aggeggio laggiù per usarlo?",
       "GUARDATE!",
       "Brutter sapeva che amici hanno bisogno di passaggio se Teste di Metallo attaccano.",
@@ -321,7 +321,7 @@
     "city-errol-challenge-intro": [
       "Ehi! Torna a lavorare, tesoro.",
       "Sta già lavorando, ciccione! Oh, che noioso.",
-      "Attento a te o sarai il prossimo trofeo che adornerà queste pareti!",
+      "Attento a te, o sarai il prossimo trofeo che adornerà queste pareti!",
       "Jak, voglio che tu rinunci alla vittoria nel Campionato. Basterà che lasci vincere Erol.",
       "Hai scommesso contro di noi?!",
       "Jak, Jak... sono soltanto affari.",
@@ -439,7 +439,7 @@
       "Se da qui riuscirete a raggiungere il Garage di Gara, vicino allo Stadio, in meno di tre minuti",
       "il mio cliente dice che potrebbe prendervi in considerazione per la sua scuderia.",
       "Eheheheh...",
-      "Rendetemi orgoglioso! Mmmmh."
+      "Rendetemi orgoglioso! Mmmmh?"
     ],
     "city-keira-hover-challenge-intro": [
       "Ehm... salve.",
@@ -456,7 +456,7 @@
       "D'accordo, chiedo scusa!",
       "Sentite, se pensate di avere del fegato per gareggiare in questa città,",
       "provate il mio prototipo di Jet Board nel Circuito dello Stadio.",
-      "\"Jet Board\"...",
+      "\"Jet Board\"..!",
       "Se vincerete la Sfida dello Stadio, vi prenderò in considerazione per la mia scuderia."
     ],
     "city-keira-hover-challenge-res": [
@@ -472,7 +472,7 @@
       "Perché forse tu puoi farmi entrare!",
       "Vuoi fare una visita di piacere, giusto?",
       "Già, sono un \"grandissimo fan\" del Barone.",
-      "Ok, vi aiuterò, a patto che la piantiate di seccarmi.",
+      "Okaay, vi aiuterò, a patto che la piantiate di seccarmi.",
       "Ho visto un vecchio ascensore di manutenzione alla base di una delle torri di supporto.",
       "Quell'ascensore vi porterà dentro il Palazzo, a condizione che troviate un modo per dargli energia."
     ],
@@ -1048,7 +1048,7 @@
       "Vin sta attivando il Passaggio Temporale, dobbiamo andarcene subito!"
     ],
     "intro-city-square": [
-      "Ok, ok lo giuro. Questa è l'ultima volta, ho detto l'ULTIMA, che tocco qualche stupidissima roba Precursor!",
+      "Ok, ok, lo giuro. Questa è l'ultima volta ho detto, l'ULTIMA, che tocco qualche stupidissima roba Precursor!",
       "Eccolo. Muovetevi.",
       "State lontani dall'animale!",
       "AAGGHHHH!",
@@ -1081,7 +1081,7 @@
       "per salvarti!",
       "È da due anni che ti sto cercando! Dì qualcosa! Solo una!",
       "Ucciderò Praxis!",
-      "Shhhhh! Ok, ora ti Porto fuori da qui.",
+      "Shhhhh! Ok, ora ti porto fuori da qui.",
       "Solo il tempo di capire come aprire le chiusure di sicurezza della sedia.",
       "AAARGHH-AH!",
       "Aaah, ce l'hai fatta da solo!",
@@ -1156,7 +1156,7 @@
       "Io sono il grande Pecker.",
       "Sì, sì, lo so... mia madre aveva una fantasia... molto scarsa, direi.",
       "Sono l'interprete di Onin.",
-      "Onin vi dà il benvenuto... bla, bla, bla, bla, bla, bla, bla e dopo i soliti noiosi saluti,",
+      "Onin vi dà il benvenuto... bla, bla, bla, bla, bla, e dopo i soliti noiosi saluti,",
       "dice che è felice di rivederti, Jak.",
       "Ma non l'ho mai vista prima d'ora!",
       "Prima... dopo... non ha importanza. Lei-",
@@ -1468,12 +1468,12 @@
       "E con armi più letali delle tue ascelle sudate in una torrida giornata di agosto?!",
       "Senti, brutta testa di fagiolo, ti propongo un'alternativa: noi ce ne stiamo qui tranquilli a fare la bella vita e tu vai a infilarti nelle Fogne.",
       "Noi non faremo un bel niente finché non ci dirai perché le Teste di Metallo fanno affari con l'esercito del Barone.",
-      "Avrei dovuto gambizzarvi immediatamente, ok?!",
+      "Avrei dovuto gambizzarvi immediatamente, okay?!",
       "Io so soltanto che il Barone ha stretto un accordo disperato col leader delle Teste di Metallo.",
       "Le Teste di Metallo hanno bisogno di Eco, e il Barone li rifornisce periodicamente.",
       "In cambio, le Teste di Metallo hanno accettato di attaccare la città in modo che il Regno del terribile Barone possa continuare ad esistere.",
       "Già... ma quanto può durare un accordo simile?",
-      "Beh, il Barone sta per finire l'Eco, ok? E le Teste di Metallo non hanno molta pazienza.",
+      "Beh, il Barone sta per finire l'Eco, okay? E le Teste di Metallo non hanno molta pazienza.",
       "Il Barone Praxis HA BISOGNO di questa guerra per mantenere il potere,",
       "altrimenti la città incoronerà il suo vero sovrano, ovunque si trovi adesso quella peste!",
       "Daxter e io ci infileremo nelle Fogne.",
@@ -1563,7 +1563,7 @@
       "Molti eoni sono passati da quando la nostra speranza splendeva lucente.",
       "Oggi hai dato prova di meritare l'eredità di Mar.",
       "Sta parlando di me!",
-      "Grazie vostra Monumentalità, questa Tomba non era difficile!",
+      "Grazie Vostra Monumentalità, questa Tomba non era difficile!",
       "Ciò che stai per ricevere contiene enorme potere, e con esso una grave responsabilità.",
       "Eoni fa i Precursor combatterono una guerra contro gli Hora-quan,",
       "le creature malvagie che voi conoscete come \"Teste di Metallo\".",
@@ -1692,7 +1692,7 @@
     ],
     "DSbop004": [
       "Ooh, è alto! ",
-      "Prova a saltare e mentre sei in aria datti la spinta per saltare di nuovo.",
+      "Prova a saltare, e mentre sei in aria datti la spinta per saltare di nuovo.",
       "Dovresti raggiungerlo."
     ],
     "DSbop005": [
@@ -2289,7 +2289,7 @@
       "Dannate Teste di Metallo."
     ],
     "asha052": [
-      "Centro."
+      "Centro!"
     ],
     "asha053": [
       "Ne stanno arrivando altre!"
@@ -3402,7 +3402,7 @@
       "Sei in arresto. Arrenditi."
     ],
     "cityv058": [
-      "Questo settore è off limits."
+      "Questo settore è off limit."
     ],
     "cityv061": [
       "Sistema di nuovo online, codice verde."
@@ -3554,7 +3554,7 @@
       "La città ti è riconoscente."
     ],
     "cityv155": [
-      "I sensori indicano una traccia di Eco blu in città.",
+      "I sensori indicano una traccia di Eco Blu in città.",
       "Raccogli tutto l'Eco prima che si disperda e riceverai una ricompensa."
     ],
     "cityv156": [
@@ -6861,7 +6861,7 @@
       "Hai visto tutto?"
     ],
     "kg187b": [
-      "Hai visto tutto?"
+      "Hai visto tutto."
     ],
     "kg188": [
       "Nah."
@@ -7383,7 +7383,7 @@
       "Abbiamo perso un prigioniero Lurker."
     ],
     "kg266a": [
-      "È un prigioniero Lurker con lui!"
+      "Ha un prigioniero Lurker con lui!"
     ],
     "kg267a": [
       "Eliminateli tutti!"
@@ -7995,11 +7995,11 @@
     ],
     "krew010": [
       "Ottimo lavoro, ragazzi! Avete distrutto tutte le torrette.",
-      "Ora, tornate alla coscia di porco."
+      "Ora, tornate alla Coscia di Porco."
     ],
     "kwbf001": [
       "Lo sai che non posso combattere onestamente!",
-      "Ho un'arma segreta: il campo duplicatore.",
+      "Ho un'arma segreta: il Campo Duplicatore.",
       "Saluta il mio amico!",
       "Moltiplicarmi! Hehehehe... che bellezza."
     ],
@@ -8109,7 +8109,7 @@
       "Non puoi eliminarci tutti!"
     ],
     "kwbf038": [
-      "Preso! Ti ho colpito."
+      "Preso! Ti ho colpito!"
     ],
     "kwbf039": [
       "Fiuh. È poco più di un allenamento."
@@ -8131,7 +8131,7 @@
       "Portami altre 200 Gemme del Teschio, e potrai controllare un altro Potere Oscuro."
     ],
     "ora008": [
-      "Portami altre Gemme del Teschio e potrai controllare un Potere Oscuro."
+      "Portami altre Gemme del Teschio, e potrai controllare un Potere Oscuro."
     ],
     "ora009": [
       "Non hai abbastanza Gemme del Teschio.",
@@ -8390,7 +8390,7 @@
       "Rinuncia alla tua libertà, e IO ti proteggerò."
     ],
     "prop031": [
-      "Abbiate fede in me, e la terra promessa sarà vostra..."
+      "Abbiate fede in me, e la Terra Promessa sarà vostra..."
     ],
     "prop032": [
       "La città ha bisogno di una capo forte! Non di un giovane folle."
